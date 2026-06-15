@@ -1,5 +1,5 @@
 <div class="container">
-    <img *ngIf="thumbnailUrl" src={{thumbnailUrl}} />
+    <img *ngIf="thumbnailUrl" [src]="thumbnailUrl" />
     <div class="details-container">
         <h3>{{title}}</h3>
         <div class="year-badge">
